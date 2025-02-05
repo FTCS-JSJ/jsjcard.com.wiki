@@ -3,7 +3,7 @@ Is it Ethical to use AI in our Resume?
 
 AI-Powered Resumes: Cheating or Smart Strategy for JSJ Card Users?
 I. Introduction
-The Rise of AI in Job Searching: The modern job market is increasingly reliant on technology, with Applicant Tracking Systems (ATS) and AI-powered screening becoming commonplace. This shift makes understanding and leveraging AI in resume creation crucial, especially for job seekers utilizing platforms like [jsjcardard.com](http://www.jsjcardard.com/) . JSJ Card's mission is to empower job seekers, and understanding the role of AI in resume building is a key part of that.
+The Rise of AI in Job Searching: The modern job market is increasingly reliant on technology, with Applicant Tracking Systems (ATS) and AI-powered screening becoming commonplace. This shift makes understanding and leveraging AI in resume creation crucial, especially for job seekers utilizing platforms like [jsjcard.com](http://www.jsjcard.com/) . JSJ Card's mission is to empower job seekers, and understanding the role of AI in resume building is a key part of that.
 The Promise of AI Resume Tools: AI-powered resume tools offer enticing benefits: faster resume creation, keyword optimization for ATS compatibility, and even suggestions for skills matching.1 For JSJ Card users looking to maximize their job search potential, these tools can seem like a valuable asset.
 The Ethical Dilemma: But the rise of AI in resume creation begs the question: Does using AI cross ethical lines? Is it "cheating," or simply a smart strategy to leverage technology, particularly for those seeking opportunities through JSJ Card's job seeker services?
 
